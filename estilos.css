@@ -43,7 +43,7 @@
 .fila {
   display: flex;
   flex-direction: row;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: flex-start;
   align-items: flex-start;
   width: 100%;
@@ -52,7 +52,7 @@
 .cajaC,
 .cajaDsmall,
 .cajaE {
-  width: 32%;
+  width: 33.3%;
   height: 90px;
 }
 
