@@ -26,15 +26,33 @@
   height: 220px;
 }
 
-.cajaA {
+.derecha {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
   width: 76%;
+}
+
+.cajaA {
+  width: 100%;
   height: 90px;
+}
+
+.fila {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
 }
 
 .cajaC,
 .cajaDsmall,
 .cajaE {
-  width: 24%;
+  width: 32%;
   height: 90px;
 }
 
